@@ -1,0 +1,36 @@
+# Go build artifacts
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+
+# Dependency directories
+vendor/
+
+# IDE/editor configs
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+server.log
+
+# Environment files
+.env
+
+# Database files
+*.db
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+.env
+.env.local
+.env.*.local
+context.txt
+Dockerfile
+

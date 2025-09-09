@@ -1,0 +1,6 @@
+
+
+###
+GET HTTP://localhost:8080/cotacao
+Accept: application/json
+

@@ -1,0 +1,10 @@
+FROM golang:1.24-bullseye
+WORKDIR /app
+COPY . .
+
+RUN apt-get update && apt-get install -y gcc
+ENV CGO_ENABLED=1
+RUN go version
+RUN go build -o server-app ./server/cmd/main.go
+EXPOSE 8080
+CMD ["/app/server-app"]
