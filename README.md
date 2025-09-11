@@ -5,6 +5,7 @@
 ### Pré-requisitos
 - Go 1.24 instalado
 - SQLite instalado
+- atençao ao go.mod e go.sum  pois foram gerado em mac os m1
 
 ### Server
 ```sh
